@@ -3,6 +3,8 @@
 A desk (or fridge) buddy for the M5Stack Cardputer ADV that shows your coding agents and lets you answer them.
 Every running agent is a terminal cursor with eyes. Works with Claude Code; Codex and Gemini adapters are included.
 
+<img src="docs/nacho.jpg" width="640" alt="Nacho on a Cardputer ADV: one buddy working, one with a tick, ready to read">
+
 [![Nacho in action](docs/demo.gif)](docs/demo.mp4)
 
 **[Watch the demo with sound](docs/demo.mp4)** (40 seconds)
