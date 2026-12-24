@@ -1,6 +1,6 @@
 # Nacho
 
-Nacho is a pocket buddy for your AI Agents.
+Nacho is a pocket/desk buddy for your AI Agents.
 It can manage your sessions, start new ones, approve commands, read replies, or just talk to them lol, from anywhere on your wifi.
 runs on an m5stack cardputer adv.
 
