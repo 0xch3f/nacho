@@ -1,7 +1,8 @@
 # Nacho
 
-A desk (or fridge) buddy for the M5Stack Cardputer ADV that shows your coding agents and lets you answer them.
-Every running agent is a terminal cursor with eyes. Works with Claude Code; Codex and Gemini adapters are included.
+Nacho is a pocket buddy for your AI Agents.
+It can manage your sessions, start new ones, approve commands, read replies, or just talk to them lol, from anywhere on your wifi.
+runs on an m5stack cardputer adv.
 
 <img src="docs/nacho.jpg" width="640" alt="Nacho on a Cardputer ADV: one buddy working, one with a tick, ready to read">
 
