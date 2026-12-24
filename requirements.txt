@@ -1,0 +1,6 @@
+platformio>=6.1.18
+pyserial>=3.5
+cryptography>=43
+pywhispercpp>=1.4
+numpy>=2
+pillow>=11
